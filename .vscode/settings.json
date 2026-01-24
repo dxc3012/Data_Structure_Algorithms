@@ -1,0 +1,8 @@
+{
+    "github.copilot.nextEditSuggestions.fixes": true,
+    "editor.inlineSuggest.edits.renderSideBySide": "auto",
+    "editor.inlineSuggest.edits.allowCodeShifting": "always",
+    "files.associations": {
+        "ostream": "cpp"
+    }
+}
